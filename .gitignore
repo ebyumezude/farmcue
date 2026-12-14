@@ -1,5 +1,6 @@
 __pycache__/
 .venv/
 *.wav
-*_farmcue.*
+*_farmcue.json
+*_farmcue.png
 data/
